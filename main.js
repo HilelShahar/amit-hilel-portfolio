@@ -173,7 +173,7 @@
       "UX Design at the Technion, an M.A. in Social Psychology (IDC), and a B.A. in Psychology. That psych foundation is why I always look for the 'why' behind behavior.",
       "Figma, Axure, Lookback, NVivo, SPSS, SQL, Google Analytics, SurveyMonkey - plus AI tools like Claude, ChatGPT, and Cursor for research and prototyping.",
       "Email amithilel0211@gmail.com, call +1 (650) 405-2823, or connect on LinkedIn (linkedin.com/in/amithilel). I'm based in Sunnyvale, CA.",
-      "Yes - I'm open to freelance research engagements and full-time roles. Use the Contact page or email me and let's talk.",
+      "Yes - I'm open to full-time product and UX research roles. Use the Contact page or email me and let's talk.",
       "I'm a proud mom to Romi and Ray (plus two mischievous dogs!). Outside UX you'll find me working out, hunting down food gems, or experimenting in my kitchen."
     ];
     function findAnswer(text) {
