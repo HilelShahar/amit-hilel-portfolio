@@ -238,6 +238,7 @@
         <li><a href="#digitel"><span class="tag">try it</span> A generic hello <span class="pg">p.03</span></a></li>
         <li><a href="#glasses"> Two screens that never spoke <span class="pg">p.04</span></a></li>
         <li><a href="#arduino"> First researcher in the room <span class="pg">p.05</span></a></li>
+        <li><a href="#chatbox"> We almost built a chat box <span class="pg">p.06</span></a></li>
       </ul>
     </nav>
 
@@ -433,6 +434,31 @@
       <p>Building a practice where none exists is half method, half stubbornness — mostly I just refuse to let a team quietly build the wrong thing. Two books basically wrote my job description, and I hand them to anyone starting out: Erika Hall's <em>Just Enough Research</em> — rigor without the ceremony — and Teresa Torres's <em>Continuous Discovery Habits</em>, for keeping it alive once you've earned the seat. The mismatch I found, by the way, was textbook Norman: two mental models that had quietly drifted apart.</p>
       <p class="reading"><span class="lbl">see it live —</span> <a href="https://www.arduinostudio.com/" target="_blank" rel="noopener">arduinostudio.com ↗</a></p>
       <p class="reading" style="border-top:none;padding-top:0"><span class="lbl">further reading —</span> Erika Hall, <a href="https://www.goodreads.com/book/show/18667915-just-enough-research" target="_blank" rel="noopener"><em>Just Enough Research</em></a> · Teresa Torres, <a href="https://www.producttalk.org/2021/05/continuous-discovery-habits/" target="_blank" rel="noopener"><em>Continuous Discovery Habits</em></a> (2021).</p>
+    </article>
+
+    <!-- 06 -->
+    <article class="entry" id="chatbox">
+      <span class="tape"></span>
+      <p class="stamp"><span class="no">FIELD NOTE 06</span> the CX platform &middot; synthesis week</p>
+      <h2>We almost built a chat box</h2>
+      <p class="dek">the obvious AI feature was the wrong one, and finding out why shaped the whole product</p>
+      <p class="lede">Put the transcripts in, let people ask questions. Everyone could picture it. I'm glad we didn't build it.</p>
+      <p>I went into those interviews assuming researchers would tell me analysis was hard. Nobody said that. What they said, over and over, was that it was <em>slow</em>, and that it was the part of the job they resented.</p>
+      <p>The picture was always the same. Twelve interviews and a survey are done. Then comes a week of sorting: reading transcripts to find which quote said what, building a coding scheme, re-reading everything against it, realising on interview nine that the scheme from interview two was wrong. Pulling survey crosstabs in from a different tool by hand. By the time the deck exists, someone has usually already answered the question by guessing.</p>
+      <p>That gap between <em>hard</em> and <em>slow</em> turned out to be the whole brief. It meant the person already knew what good looked like. They just couldn't get there fast enough. So the job was never to make the machine smart. It was to take away the sorting without taking away the judgment.</p>
+      <div class="lens">
+        <span class="lens-k">the lens</span>
+        <p><b>Psychology &mdash;</b> people don't delegate work they'll be held responsible for. A researcher signs their name to the recommendation, so anything they can't verify, they'll redo. Speed that costs verifiability isn't speed.</p>
+        <p><b>Product thinking &mdash;</b> a chat box answers the question you thought to ask. Synthesis is mostly about the question you didn't.</p>
+      </div>
+      <p>The chat box died on two counts. It has no visible provenance, so nothing it says can be checked at a glance. And it leaves the researcher doing exactly the same work, only now by typing prompts instead of highlighting transcripts.</p>
+      <p>The opposite extreme was more tempting: upload everything, get finished themes back. I argued against that one harder, because it's accurate enough to be dangerous. The researcher can't tell which parts need checking, so they either trust all of it or re-read everything. In practice they re-read everything, which costs more than doing it by hand.</p>
+      <p>The safe option was just better manual tooling. Faster tagging, a nicer coding view. It would have shipped, and it would have made the same workflow maybe thirty percent faster. But nobody complained that coding was clumsy. They complained that there was too much of it.</p>
+      <p><span class="mark">So: the machine proposes, the person decides, and nothing appears on screen without the evidence behind it one click away.</span></p>
+      <p>In practice that meant themes arrive as a <em>proposal</em>, not a result. Cards with a name, how many participants it covers, and the three quotes behind it. Merge, split, rename, delete, all one click and all reversible. The first twenty minutes of work are already done and visibly wrong in places, which is a far better place to start than an empty coding scheme. Click any theme, number or sentence and the source opens beside it with the passage marked. There is no screen in the product where a claim sits on its own, and that single constraint drove most of the layout.</p>
+      <p>It costs us things, on purpose. It's slower than full automation, so a competitor promising the whole week back will demo better than us. Keeping evidence beside everything eats screen space and makes small screens genuinely worse. And showing people a first set of themes anchors them, which makes it that bit less likely they invent a better frame themselves. That last one I'd want to watch after launch rather than argue about before it.</p>
+      <p>Which is why the number I care about isn't the time saved. It's the share of proposed themes people edit or delete. If that sits near zero, everyone is rubber-stamping, and the product has quietly turned into the thing I argued against.</p>
+      <p class="reading"><span class="lbl">the project &mdash;</span> <a href="revolutionizing-cx.html">Revolutionizing CX &nearr;</a></p>
     </article>
 
     <p class="nb-end">— more pages soon —</p>
