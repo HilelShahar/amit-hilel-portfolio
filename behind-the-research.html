@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script defer src="analytics.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Behind the Research - Amit Hilel</title>
+<meta name="description" content="Annotated research artifacts by Amit Hilel: quota designs, data cleaning rules, qualitative coding systems and journey maps, each with context and methodological decisions." />
+<link rel="canonical" href="https://www.amithilel.com/behind-the-research.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Behind the Research - Amit Hilel" />
+<meta property="og:description" content="Annotated research artifacts by Amit Hilel: quota designs, data cleaning rules, qualitative coding systems and journey maps, each with context and methodological decisions." />
+<meta property="og:url" content="https://www.amithilel.com/behind-the-research.html" />
+<meta property="og:image" content="https://www.amithilel.com/amit-headshot.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="LOGO%20AMIT.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Nunito:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="case-study.css" />
+<link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header pill-header">
+  <nav class="nav-pill">
+    <a class="brand" href="index.html">
+      <img class="avatar" src="LOGO%20AMIT.png" alt="Amit Hilel" /><span>Amit Hilel</span>
+    </a>
+    <div class="nav-center-wrap">
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="research.html" class="active">Research</a>
+        <a href="products.html">Products</a>
+        <a href="lab.html">Research Lab</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <a class="btn-dark" href="mailto:amithilel0211@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        <span>Say Hello</span>
+      </a>
+      <a class="btn-dark-sq" href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21H17v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg>
+      </a>
+      <button class="nav-toggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<section class="about-hero"><div class="container reveal in"><p class="eyebrow">Behind the Research</p><h1 class="gradient-text">Show the work, not just the outcome.</h1><p class="sub">Working artifacts from my research: sample designs, cleaning rules, coding systems, journey maps. Each one states its context, my contribution and the decision behind it.</p></div></section>
+<section class="section"><div class="container">
+
+<div class="legend panel reveal"><h2 class="gl-title">How to read the labels</h2><p class="muted" style="margin:.3rem 0 0">Every artifact carries a confidentiality label: <span class="conf">Publicly available</span> <span class="conf">Anonymized research artifact</span> <span class="conf">Reconstructed example</span>. Client names, respondent details and unpublished findings are never shown. Blurring is baked into the image file.</p></div>
+
+<div class="filters reveal" role="group" aria-label="Filter artifacts by type" data-filters><button type="button" class="chip on" data-filter="all" aria-pressed="true">All</button><button type="button" class="chip" data-filter="Survey" aria-pressed="false">Survey</button><button type="button" class="chip" data-filter="Sample design" aria-pressed="false">Sample design</button><button type="button" class="chip" data-filter="Data preparation" aria-pressed="false">Data preparation</button><button type="button" class="chip" data-filter="Analysis" aria-pressed="false">Analysis</button><button type="button" class="chip" data-filter="Qualitative coding" aria-pressed="false">Qualitative coding</button><button type="button" class="chip" data-filter="Synthesis" aria-pressed="false">Synthesis</button><button type="button" class="chip" data-filter="Study design" aria-pressed="false">Study design</button><button type="button" class="chip" data-filter="Reporting" aria-pressed="false">Reporting</button></div>
+<div class="art-grid"><article class="art-tile art-card reveal" data-type="Survey"><figure><img class="pf-zoom" src="research/sm-demo-9-preview.jpg" alt="Screening logic and randomization, in the survey tool" loading="lazy" /></figure><div class="at-body"><p class="art-type">Survey</p><h3>Screening logic and randomization, in the survey tool</h3><p>Screen out people outside the decision first, randomize the criteria list to avoid order bias, and add an attention check.</p><div class="at-foot"><span class="conf">Synthetic demonstration data</span><a href="global-surveyz.html">Global Surveyz →</a></div></div></article><article class="art-tile art-card reveal" data-type="Sample design"><figure><img class="pf-zoom" src="research/sm-quotas.jpg" alt="Combination quota in the survey tool" loading="lazy" /></figure><div class="at-body"><p class="art-type">Sample design</p><h3>Combination quota in the survey tool</h3><p>Tie the quota to three screening questions so a respondent is assigned to a cell before the main questionnaire starts.</p><div class="at-foot"><span class="conf">Anonymized research artifact</span><a href="global-surveyz.html">Global Surveyz →</a></div></div></article><article class="art-tile art-card reveal" data-type="Data preparation"><figure><img class="pf-zoom" src="research/sm-cleaning.jpg" alt="Cleaning rules: 436 to 400" loading="lazy" /></figure><div class="at-body"><p class="art-type">Data preparation</p><h3>Cleaning rules: 436 to 400</h3><p>Remove speeders with a fixed time threshold, set before looking at any answers.</p><div class="at-foot"><span class="conf">Anonymized research artifact</span><a href="global-surveyz.html">Global Surveyz →</a></div></div></article><article class="art-tile art-card reveal" data-type="Qualitative coding"><figure><img class="pf-zoom" src="research/store-tagging.jpg" alt="NVivo tagging system" loading="lazy" /></figure><div class="at-body"><p class="art-type">Qualitative coding</p><h3>NVivo tagging system</h3><p>Separate what people did (behaviors) from why they did it (motivations), so the journey map can show both.</p><div class="at-foot"><span class="conf">Anonymized research artifact</span><a href="glassesusa.html">GlassesUSA →</a></div></div></article><article class="art-tile art-card reveal" data-type="Synthesis"><figure><img class="pf-zoom" src="research/store-journey.jpg" alt="In-store journey map" loading="lazy" /></figure><div class="at-body"><p class="art-type">Synthesis</p><h3>In-store journey map</h3><p>Put the emotional curve under the steps, so the low points are visible next to what caused them.</p><div class="at-foot"><span class="conf">Anonymized research artifact</span><a href="glassesusa.html">GlassesUSA →</a></div></div></article><article class="art-tile art-card reveal" data-type="Synthesis"><figure><img class="pf-zoom" src="NAVIGATIONG%20MUNICIPAL%20SERVICES/Container%20(12).png" alt="Resident journey map" loading="lazy" /></figure><div class="at-body"><p class="art-type">Synthesis</p><h3>Resident journey map</h3><p>Map by portal area instead of by time, because residents arrive with one task, not a full visit.</p><div class="at-foot"><span class="conf">Anonymized research artifact</span><a href="municipal-services.html">Tel Aviv Municipality →</a></div></div></article><article class="art-tile art-card reveal" data-type="Study design"><figure><img class="pf-zoom" src="research/digitel-1.jpg" alt="Usability study sample" loading="lazy" /></figure><div class="at-body"><p class="art-type">Study design</p><h3>Usability study sample</h3><p>Equal age groups and the same tasks in both session types, so results can be compared.</p><div class="at-foot"><span class="conf">Reconstructed example</span><a href="municipal-services.html">Tel Aviv Municipality →</a></div></div></article><article class="art-tile art-card reveal" data-type="Study design"><figure><img class="pf-zoom" src="research/whatsapp-106-1.jpg" alt="Two-part study design" loading="lazy" /></figure><div class="at-body"><p class="art-type">Study design</p><h3>Two-part study design</h3><p>Add a field part to a usability study, because a chatbot depends on real context.</p><div class="at-foot"><span class="conf">Reconstructed example</span><a href="whatsapp-106.html">106+ WhatsApp →</a></div></div></article><article class="art-tile art-card reveal" data-type="Reporting"><figure><img class="pf-zoom" src="research/whatsapp-106-3.jpg" alt="How findings were prioritized" loading="lazy" /></figure><div class="at-body"><p class="art-type">Reporting</p><h3>How findings were prioritized</h3><p>Report what residents did in the field next to what they said in the lab.</p><div class="at-foot"><span class="conf">Reconstructed example</span><a href="whatsapp-106.html">106+ WhatsApp →</a></div></div></article><article class="art-tile art-card reveal" data-type="Sample design"><figure><img class="pf-zoom" src="research/marketest-1.jpg" alt="Tracking study sample design" loading="lazy" /></figure><div class="at-body"><p class="art-type">Sample design</p><h3>Tracking study sample design</h3><p>Equal samples per bank, so a small bank is read as reliably as a large one.</p><div class="at-foot"><span class="conf">Reconstructed example</span><a href="marketest.html">Marketest →</a></div></div></article><article class="art-tile art-card reveal" data-type="Reporting"><figure><img class="pf-zoom" src="research/marketest-3.jpg" alt="Tracking table layout" loading="lazy" /></figure><div class="at-body"><p class="art-type">Reporting</p><h3>Tracking table layout</h3><p>Show every round on one chart and mark only differences that pass a significance test.</p><div class="at-foot"><span class="conf">Reconstructed example</span><a href="marketest.html">Marketest →</a></div></div></article><article class="art-tile art-card reveal" data-type="Analysis"><figure><img class="pf-zoom" src="research/demo-survey-process-5.jpg" alt="Crosstab with significance letters" loading="lazy" /></figure><div class="at-body"><p class="art-type">Analysis</p><h3>Crosstab with significance letters</h3><p>Equal bases per segment and a letter for every significant difference, so nobody over-reads a small gap.</p><div class="at-foot"><span class="conf">Synthetic demonstration data</span><a href="global-surveyz.html">Global Surveyz →</a></div></div></article></div>
+<p class="muted art-empty" hidden>No artifacts of this type yet.</p>
+</div></section><section class="section connect" id="contact">
+  <div class="container narrow">
+    <div class="section-head reveal" style="text-align:center"><p class="eyebrow" style="text-align:center">Say hello</p><h2 class="gradient-text">Let's connect</h2><p style="margin-inline:auto">Open to senior UX research, mixed-methods and AI product research roles. Sunnyvale, California · San Francisco Bay Area</p></div>
+    <div class="connect-row reveal">
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="Amit_Hilel_CV_2026.pdf" target="_blank" rel="noopener">Resume</a>
+      <button class="btn btn-primary" data-copy-email="amithilel0211@gmail.com">Copy my email</button>
+    </div>
+    <p class="copy-toast" data-copy-toast></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer" style="text-align:left">
+  <div class="container">
+    <div class="foot-cols">
+      <div>
+        <div class="foot-brand">Amit Hilel</div>
+        <p class="muted" style="margin-top:8px;max-width:36ch">Mixed-methods researcher. Behavioral science, quantitative rigor and hands-on product building.</p>
+        <p class="muted" style="margin-top:4px;font-size:.9rem">Sunnyvale, California · San Francisco Bay Area</p>
+        <div class="social-row" style="justify-content:flex-start;margin-top:10px">
+          <a class="icon-btn" href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21H17v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg></a>
+          <a class="icon-btn" href="https://www.facebook.com/amit.hilel.7" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-2.9h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6v1.9H16l-.4 2.9h-2.1v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a class="icon-btn" href="mailto:amithilel0211@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+        </div>
+      </div>
+      <div><h5>Navigation</h5><a href="index.html">Home</a><a href="research.html">Research</a><a href="products.html">Products</a><a href="lab.html">Research Lab</a><a href="about.html">About</a></div>
+      <div>
+        <h5>More</h5>
+        <a href="behind-the-research.html">Behind the Research</a>
+        <a href="Amit_Hilel_CV_2026.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div style="text-align:center;color:var(--brown-500);font-size:.85rem;padding-top:10px">© <span data-year>2026</span> Amit Hilel. Designed &amp; built with care.</div>
+  </div>
+</footer>
+<script src="portfolio.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <script defer src="analytics.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Field Notes — Amit Hilel</title>
-<meta name="description" content="A working notebook — UX research stories, half-formed opinions, and a few interactive scraps. By Amit Hilel." />
+<title>Field Notes - Amit Hilel</title>
+<meta name="description" content="A working notebook - UX research stories, half-formed opinions, and a few interactive scraps. By Amit Hilel." />
 <link rel="icon" href="LOGO%20AMIT.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,7 +72,7 @@
     margin:-.2rem 0 1.3rem;padding-left:16px;border-left:3px solid rgba(54,86,140,.35);transform:rotate(-.5deg)}
   .note .arr{color:var(--brown-400);margin-right:4px}
 
-  /* "the lens" — explicit psychology + product-thinking synthesis */
+  /* "the lens" - explicit psychology + product-thinking synthesis */
   .lens{background:var(--cream-100);border:1px solid var(--brown-200);border-left:4px solid var(--pen);
     border-radius:10px;padding:15px 18px 16px;margin:22px 0 16px;box-shadow:0 10px 24px -20px rgba(74,47,23,.5)}
   .lens .lens-k{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--pen);margin-bottom:8px}
@@ -101,7 +101,7 @@
 
   .nb-end{text-align:center;font-family:var(--hand);font-size:1.6rem;color:var(--brown-500);margin:8px auto 0}
 
-  /* from the shelf — real must-read books */
+  /* from the shelf - real must-read books */
   .shelf{margin:24px 0 4px}
   .shelf .lbl{font-family:var(--hand);font-size:1.35rem;color:var(--pen);margin:0 0 8px}
   .books{display:flex;gap:12px;flex-wrap:wrap}
@@ -167,7 +167,7 @@
     .nb-wrap,.nb-entries{padding:0 14px}
     .nb-cover h1{font-size:clamp(1.9rem,8vw,3.7rem)}
     .nb-cover .lead{font-size:1.04rem}
-    /* index / TOC — let long titles wrap, drop the tilt, smaller hand type */
+    /* index / TOC - let long titles wrap, drop the tilt, smaller hand type */
     .nb-index{padding:20px 16px 16px;transform:none}
     .nb-index h2{padding-left:22px}
     .nb-toc li{padding-left:22px}
@@ -175,9 +175,9 @@
     .nb-toc a{font-size:1.2rem;flex-wrap:wrap;gap:4px 8px;align-items:center}
     .nb-toc .pg{font-size:1.1rem}
     .nb-toc .tag{font-size:.54rem}
-    /* sticky note — drop tilt + heavy padding so it can't tip past the edge */
+    /* sticky note - drop tilt + heavy padding so it can't tip past the edge */
     .sticky{padding:18px 16px 16px;transform:none}
-    /* paper entries — no tilt on phones (corners were clipping) */
+    /* paper entries - no tilt on phones (corners were clipping) */
     .entry{padding:38px 18px 30px}
     .entry::after{left:15px}
     .entry:nth-child(odd),.entry:nth-child(even){transform:none}
@@ -186,7 +186,7 @@
     .entry h2{font-size:1.5rem}
     .entry p{font-size:1.04rem}
     .entry p.lede:first-letter{font-size:2.8rem}
-    /* interactive demos — tighter padding, full-width controls */
+    /* interactive demos - tighter padding, full-width controls */
     .demo{padding:16px}
     .seg{display:flex;width:100%;flex-wrap:nowrap}
     .seg-b{flex:1 1 0;min-width:0;padding:.5rem .45rem;font-size:.74rem;line-height:1.2;text-align:center}
@@ -200,22 +200,31 @@
   }
   @media(prefers-reduced-motion:reduce){.bar-fill,.seg-b,.nb-toc a{transition:none}.entry{transform:none}}
 </style>
+<link rel="stylesheet" href="portfolio.css" />
 </head>
 <body>
 <header class="site-header pill-header">
   <nav class="nav-pill">
-    <a class="brand" href="index.html"><img class="avatar" src="LOGO%20AMIT.png" alt="Amit Hilel" /><span>Amit Hilel</span></a>
+    <a class="brand" href="index.html">
+      <img class="avatar" src="LOGO%20AMIT.png" alt="Amit Hilel" /><span>Amit Hilel</span>
+    </a>
     <div class="nav-center-wrap">
       <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
-        <a href="index.html#work">Design</a>
+        <a href="research.html">Research</a>
+        <a href="products.html">Products</a>
+        <a href="lab.html" class="active">Research Lab</a>
         <a href="about.html">About</a>
-        <a href="blog.html" class="active">Writing</a>
       </div>
     </div>
     <div class="nav-actions">
-      <a class="btn-dark" href="mailto:amithilel0211@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>Say Hello</span></a>
-      <a class="btn-dark-sq" href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21H17v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg></a>
+      <a class="btn-dark" href="mailto:amithilel0211@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        <span>Say Hello</span>
+      </a>
+      <a class="btn-dark-sq" href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21H17v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg>
+      </a>
       <button class="nav-toggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
     </div>
   </nav>
@@ -227,7 +236,7 @@
     <div class="nb-cover reveal in">
       <span class="kick">field notes</span>
       <h1>Things I figured out<br>with my hands</h1>
-      <p class="lead muted">A working notebook — research stories, opinions I'm still arguing with myself about, and a few interactive scraps you can poke. Messy on purpose.</p>
+      <p class="lead muted">A working notebook - research stories, opinions I'm still arguing with myself about, and a few interactive scraps you can poke. Messy on purpose.</p>
     </div>
 
     <nav class="nb-index reveal" aria-label="Contents">
@@ -243,11 +252,11 @@
     </nav>
 
     <div class="sticky reveal">
-      <h3>Still on my desk — June 2026</h3>
+      <h3>Still on my desk - June 2026</h3>
       <ul>
         <li><strong>Accessibility:</strong> WCAG&nbsp;2.2 is still the standard to ship against; WCAG&nbsp;3.0's latest <a href="https://www.w3.org/TR/wcag-3.0/" target="_blank" rel="noopener">working draft</a> drops the old pass/fail grading. Worth watching, not yet worth chasing.</li>
-        <li><strong>AI &amp; UX:</strong> Jakob Nielsen called generative AI the <a href="https://www.nngroup.com/articles/ai-paradigm/" target="_blank" rel="noopener">first new UI paradigm in 60 years</a> (2023). Three years on, “designing around hallucinations” is its own craft — see field note&nbsp;02.</li>
-        <li><strong>The ethics watch:</strong> a 2024 FTC + international sweep flagged possible dark patterns on roughly <em>three‑quarters</em> of the sites and apps it reviewed. Harry Brignull — who coined the term in 2010 — now calls them <a href="https://www.deceptive.design/" target="_blank" rel="noopener">deceptive patterns</a>, and the EU's Digital Services Act bans them outright. Which is exactly why field note&nbsp;01 ends the way it does.</li>
+        <li><strong>AI &amp; UX:</strong> Jakob Nielsen called generative AI the <a href="https://www.nngroup.com/articles/ai-paradigm/" target="_blank" rel="noopener">first new UI paradigm in 60 years</a> (2023). Three years on, “designing around hallucinations” is its own craft - see field note&nbsp;02.</li>
+        <li><strong>The ethics watch:</strong> a 2024 FTC + international sweep flagged possible dark patterns on roughly <em>three‑quarters</em> of the sites and apps it reviewed. Harry Brignull - who coined the term in 2010 - now calls them <a href="https://www.deceptive.design/" target="_blank" rel="noopener">deceptive patterns</a>, and the EU's Digital Services Act bans them outright. Which is exactly why field note&nbsp;01 ends the way it does.</li>
       </ul>
     </div>
   </div>
@@ -263,7 +272,7 @@
       <h2>The default is the design</h2>
       <p class="dek">how one half-laughing sentence rerouted a whole study</p>
       <p class="lede">I almost walked past it, because it was so boring.</p>
-      <p>A hospital had hired me to find out why older adults weren't getting their flu shots. Everyone on the team arrived with a theory, and every theory was about <em>belief</em> — hesitancy, mistrust, the usual suspects. So that's what I went hunting for.</p>
+      <p>A hospital had hired me to find out why older adults weren't getting their flu shots. Everyone on the team arrived with a theory, and every theory was about <em>belief</em> - hesitancy, mistrust, the usual suspects. So that's what I went hunting for.</p>
       <p>I didn't find it. What I found, sitting beside people and their phones, was that almost nobody had decided <em>no</em>. They'd just… never reached the moment where “yes” became an appointment. The booking link was three taps deep. It wasn't top of mind. One woman told me, half-laughing, “I'd do it if it just told me when to show up.”</p>
       <aside class="note"><span class="arr">↳</span> that sentence is still pinned above my desk.</aside>
       <figure class="sketch" aria-hidden="true">
@@ -284,18 +293,18 @@
             <button class="seg-b" data-mode="optout" aria-pressed="false">Opt‑out (auto‑scheduled)</button>
           </div>
           <div class="bar"><span class="bar-fill" style="width:15%"></span><b class="bar-num">15%</b></div>
-          <p class="demo-cap">When people have to actively choose in, most never get around to it — even when they approve of the goal.</p>
+          <p class="demo-cap">When people have to actively choose in, most never get around to it - even when they approve of the goal.</p>
           <p class="demo-src">Illustrative, after Johnson &amp; Goldstein, “Do Defaults Save Lives?”, <em>Science</em> (2003).</p>
         </div>
       </div>
-      <p>And it scares me a little, because it cuts both ways. The same move that got people their flu shots is the one that quietly signs you up for a subscription you'll forget to cancel. So I keep one question taped next to that sentence: <span class="mark peach">would the user thank me if they understood exactly what this default does?</span> If the honest answer is “only if they don't notice” — I already know I'm building the wrong thing.</p>
-      <p>The theory has a tidy name: <em>choice architecture</em> — Thaler and Sunstein's <em>Nudge</em> is the field guide for it. It works because most of us, most of the time, run on the fast, automatic “System&nbsp;1” Kahneman describes: we take the path that's already laid out.</p>
+      <p>And it scares me a little, because it cuts both ways. The same move that got people their flu shots is the one that quietly signs you up for a subscription you'll forget to cancel. So I keep one question taped next to that sentence: <span class="mark peach">would the user thank me if they understood exactly what this default does?</span> If the honest answer is “only if they don't notice” - I already know I'm building the wrong thing.</p>
+      <p>The theory has a tidy name: <em>choice architecture</em> - Thaler and Sunstein's <em>Nudge</em> is the field guide for it. It works because most of us, most of the time, run on the fast, automatic “System&nbsp;1” Kahneman describes: we take the path that's already laid out.</p>
       <div class="lens">
         <span class="lens-k">the lens</span>
-        <p><b>Psychology —</b> defaults work because most choices run on Kahneman's fast, automatic System&nbsp;1: we take the path that's already laid out, so the pre‑set option quietly becomes the decision.</p>
-        <p><b>Product thinking —</b> the highest‑leverage move is often not persuasion but the default itself. That's real power over behavior — which is exactly why I treat it as an ethics decision, not just a conversion one.</p>
+        <p><b>Psychology -</b> defaults work because most choices run on Kahneman's fast, automatic System&nbsp;1: we take the path that's already laid out, so the pre‑set option quietly becomes the decision.</p>
+        <p><b>Product thinking -</b> the highest‑leverage move is often not persuasion but the default itself. That's real power over behavior - which is exactly why I treat it as an ethics decision, not just a conversion one.</p>
       </div>
-      <p class="reading"><span class="lbl">further reading —</span> the canonical proof: Johnson &amp; Goldstein, <a href="https://www.science.org/doi/10.1126/science.1091721" target="_blank" rel="noopener">“Do Defaults Save Lives?”</a> (<em>Science</em>, 2003).</p>
+      <p class="reading"><span class="lbl">further reading -</span> the canonical proof: Johnson &amp; Goldstein, <a href="https://www.science.org/doi/10.1126/science.1091721" target="_blank" rel="noopener">“Do Defaults Save Lives?”</a> (<em>Science</em>, 2003).</p>
     </article>
 
     <!-- 02 -->
@@ -305,8 +314,8 @@
       <h2>The confident wrong answer</h2>
       <p class="dek">letting AI into my research without letting it lie to me</p>
       <p class="lede">An AI once told me, very confidently, that sixty people wanted the same thing. They didn't.</p>
-      <p>These days my qualitative workflow is half NVivo, half Claude. I'll hand an LLM a stack of interview transcripts and ask it to surface the themes — the same first‑pass coding I'd do by hand, but in minutes instead of an afternoon. Used well, it's the biggest speed‑up my craft has had in years. I'll also <em>vibe‑code</em> a rough, clickable prototype in Cursor to test an idea before a team commits a whole sprint to it.</p>
-      <p>But here's the trap I walked into early. Asked for “the main theme” across a batch of interviews, the model handed me one tidy sentence: <em>users want speed above all.</em> Clean. Quotable. Wrong. Two camps were hiding in there — power users who wanted speed, and newcomers quietly begging for guidance. The AI had ironed the tension flat, and it did it in the exact same confident voice it uses when it's right.</p>
+      <p>These days my qualitative workflow is half NVivo, half Claude. I'll hand an LLM a stack of interview transcripts and ask it to surface the themes - the same first‑pass coding I'd do by hand, but in minutes instead of an afternoon. Used well, it's the biggest speed‑up my craft has had in years. I'll also <em>vibe‑code</em> a rough, clickable prototype in Cursor to test an idea before a team commits a whole sprint to it.</p>
+      <p>But here's the trap I walked into early. Asked for “the main theme” across a batch of interviews, the model handed me one tidy sentence: <em>users want speed above all.</em> Clean. Quotable. Wrong. Two camps were hiding in there - power users who wanted speed, and newcomers quietly begging for guidance. The AI had ironed the tension flat, and it did it in the exact same confident voice it uses when it's right.</p>
       <p><span class="mark">The danger isn't that AI is sometimes wrong. It's that it's wrong in the register of certainty.</span></p>
       <div class="tryit">
         <div class="demo" data-demo="aitrust">
@@ -317,15 +326,15 @@
           </div>
           <div class="ai-card">
             <div class="ai-q">“What's the main theme across these 60 interviews?”</div>
-            <div class="ai-a" data-confident>Users want <b>speed above all</b> — a clear, consistent priority across the board.</div>
-            <div class="ai-a" data-calibrated hidden>There are really <b>two camps</b>: power users want speed; new users want guidance. Don't merge them — <a href="#" onclick="return false">re‑read quotes 14, 22, 31 ↗</a> before you decide.</div>
+            <div class="ai-a" data-confident>Users want <b>speed above all</b> - a clear, consistent priority across the board.</div>
+            <div class="ai-a" data-calibrated hidden>There are really <b>two camps</b>: power users want speed; new users want guidance. Don't merge them - <a href="#" onclick="return false">re‑read quotes 14, 22, 31 ↗</a> before you decide.</div>
           </div>
-          <p class="demo-cap" data-cap>The confident version is one quotable sentence — and it quietly erased half your users.</p>
+          <p class="demo-cap" data-cap>The confident version is one quotable sentence - and it quietly erased half your users.</p>
         </div>
       </div>
       <aside class="note"><span class="arr">↳</span> seven years in SPSS taught me to distrust a number I can't trace. Same rule, new tool.</aside>
-      <p>So I let AI accelerate the work, never close it. It drafts the codes; I read the transcripts. It proposes a theme; I check the quotes behind it. Jakob Nielsen called generative AI the <em>first genuinely new interaction paradigm in sixty years</em>, and we're still writing its manners — Microsoft's <em>Guidelines for Human‑AI Interaction</em> even devote a whole group to the moment the system gets something wrong. Under it all sits an old Don Norman idea: the <em>gulf of evaluation</em>, the gap where you can't tell what just happened. A confident wrong answer is that gulf, gift‑wrapped.</p>
-      <p class="reading"><span class="lbl">further reading —</span> Jakob Nielsen, <a href="https://www.nngroup.com/articles/ai-paradigm/" target="_blank" rel="noopener">“AI: First New UI Paradigm in 60 Years”</a> (NN/g, 2023) · Microsoft, <a href="https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/" target="_blank" rel="noopener">Guidelines for Human‑AI Interaction</a>.</p>
+      <p>So I let AI accelerate the work, never close it. It drafts the codes; I read the transcripts. It proposes a theme; I check the quotes behind it. Jakob Nielsen called generative AI the <em>first genuinely new interaction paradigm in sixty years</em>, and we're still writing its manners - Microsoft's <em>Guidelines for Human‑AI Interaction</em> even devote a whole group to the moment the system gets something wrong. Under it all sits an old Don Norman idea: the <em>gulf of evaluation</em>, the gap where you can't tell what just happened. A confident wrong answer is that gulf, gift‑wrapped.</p>
+      <p class="reading"><span class="lbl">further reading -</span> Jakob Nielsen, <a href="https://www.nngroup.com/articles/ai-paradigm/" target="_blank" rel="noopener">“AI: First New UI Paradigm in 60 Years”</a> (NN/g, 2023) · Microsoft, <a href="https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/" target="_blank" rel="noopener">Guidelines for Human‑AI Interaction</a>.</p>
     </article>
 
     <!-- 03 -->
@@ -334,11 +343,11 @@
       <p class="stamp"><span class="no">FIELD NOTE 03</span> Tel Aviv · the “My DigiTel” portal</p>
       <h2>A generic hello</h2>
       <p class="dek">what a city app taught me about the first half‑second</p>
-      <p class="lede">People opened a city app that knew their address, their parking, their kids' classes — and still felt like strangers in it.</p>
-      <p>I ran mixed‑methods usability research on Tel Aviv's “My DigiTel” resident portal — payments, parking, transport, city services, classes — across mobile and desktop, with moderated interviews and unmoderated Lookback sessions segmented by age and device. The brief was about <em>findability</em>. What kept surfacing was something earlier than that: <em>expectation</em>.</p>
-      <p>Residents assumed an app the city built for <em>them</em> would feel personal — surface their neighborhood, their open requests, the things they actually use. Instead they met a generic municipal index, and every external redirect into some other system chipped away at the trust. Several just abandoned the task — not because they couldn't find the button, but because the first glance quietly said “this isn't really for you.”</p>
+      <p class="lede">People opened a city app that knew their address, their parking, their kids' classes - and still felt like strangers in it.</p>
+      <p>I ran mixed‑methods usability research on Tel Aviv's “My DigiTel” resident portal - payments, parking, transport, city services, classes - across mobile and desktop, with moderated interviews and unmoderated Lookback sessions segmented by age and device. The brief was about <em>findability</em>. What kept surfacing was something earlier than that: <em>expectation</em>.</p>
+      <p>Residents assumed an app the city built for <em>them</em> would feel personal - surface their neighborhood, their open requests, the things they actually use. Instead they met a generic municipal index, and every external redirect into some other system chipped away at the trust. Several just abandoned the task - not because they couldn't find the button, but because the first glance quietly said “this isn't really for you.”</p>
       <aside class="note"><span class="arr">↳</span> the recommendations were boring and worked: global search, fewer redirects, location &amp; interest personalization, real accessibility.</aside>
-      <p>That first glance is the whole game — so I test it directly. Show someone a screen for five seconds, take it away, and ask <em>who</em> it was for. You're not testing usability; you're testing the gut reaction that decides whether they lean in or leave. Try it on a generic city portal:</p>
+      <p>That first glance is the whole game - so I test it directly. Show someone a screen for five seconds, take it away, and ask <em>who</em> it was for. You're not testing usability; you're testing the gut reaction that decides whether they lean in or leave. Try it on a generic city portal:</p>
       <div class="tryit">
         <div class="demo" data-demo="fst">
           <p class="demo-k">what lands in five seconds · a city portal</p>
@@ -357,9 +366,9 @@
               <span class="sub">Municipal online services · for all residents</span>
             </div>
             <div class="fst-ask" hidden>
-              <p>Time's up — don't scroll back. Did that portal feel like it was built for <em>you</em>, personally?</p>
+              <p>Time's up - don't scroll back. Did that portal feel like it was built for <em>you</em>, personally?</p>
               <div class="fst-opts">
-                <button data-ok>“No — generic, for everyone”</button>
+                <button data-ok>“No - generic, for everyone”</button>
                 <button>“Yes, it knew me”</button>
                 <button>“Couldn't tell”</button>
               </div>
@@ -378,10 +387,10 @@
         </svg>
         <figcaption>five seconds. that's all you get.</figcaption>
       </figure>
-      <p>What people keep from those five seconds is the <em>loudest</em> thing, not the most important one. For My DigiTel the loudest thing was “generic city website,” and that impression set the ceiling on everything after it. The fix was never more features — it was making the very first screen say <em>this one knows you</em>.</p>
+      <p>What people keep from those five seconds is the <em>loudest</em> thing, not the most important one. For My DigiTel the loudest thing was “generic city website,” and that impression set the ceiling on everything after it. The fix was never more features - it was making the very first screen say <em>this one knows you</em>.</p>
       <p><span class="mark">People decide who a product is for in about the time this test gives them.</span></p>
-      <p>There's a number under all this, and it's faintly insulting: in a 2006 study, people formed a stable judgment of a page's visual appeal in about <strong>50 milliseconds</strong> (Lindgaard and colleagues). Fifty. Steve Krug built a whole, kinder book on the everyday version — the title is the thesis: <em>Don't Make Me Think</em>.</p>
-      <p class="reading"><span class="lbl">further reading —</span> Lindgaard et al., <a href="https://www.tandfonline.com/doi/abs/10.1080/01449290500330448" target="_blank" rel="noopener">“You have 50 milliseconds…”</a> (2006) · NN/g, <a href="https://www.nngroup.com/articles/testing-visual-design/" target="_blank" rel="noopener">first‑impression testing</a>.</p>
+      <p>There's a number under all this, and it's faintly insulting: in a 2006 study, people formed a stable judgment of a page's visual appeal in about <strong>50 milliseconds</strong> (Lindgaard and colleagues). Fifty. Steve Krug built a whole, kinder book on the everyday version - the title is the thesis: <em>Don't Make Me Think</em>.</p>
+      <p class="reading"><span class="lbl">further reading -</span> Lindgaard et al., <a href="https://www.tandfonline.com/doi/abs/10.1080/01449290500330448" target="_blank" rel="noopener">“You have 50 milliseconds…”</a> (2006) · NN/g, <a href="https://www.nngroup.com/articles/testing-visual-design/" target="_blank" rel="noopener">first‑impression testing</a>.</p>
     </article>
 
     <!-- 04 -->
@@ -391,8 +400,8 @@
       <h2>Two screens that never spoke</h2>
       <p class="dek">a journey map of one store that was secretly two</p>
       <p class="lede">A customer held up a pair of frames, squinted into the mirror, and admitted she had no idea whether they suited her. With her prescription, she literally couldn't see them.</p>
-      <p>GlassesUSA had sold eyewear online for years and was opening its first physical store. They brought me in to map the experience before the doors did. I ran in‑depth interviews with insurance‑holding customers and built a full journey map — pre‑visit, eye exam, choosing frames, checkout, and the days after — coding all of it in NVivo.</p>
-      <p>The map made one thing impossible to unsee: this wasn't one store, it was two bolted together. The eye exam was <em>medical</em> — clinical, careful, a little anxious. Choosing frames was <em>emotional</em> — playful, identity, “is this me?” The handoff between them was a cliff, and a pen‑and‑paper insurance form sat right in the middle of it, leaking trust by the minute.</p>
+      <p>GlassesUSA had sold eyewear online for years and was opening its first physical store. They brought me in to map the experience before the doors did. I ran in‑depth interviews with insurance‑holding customers and built a full journey map - pre‑visit, eye exam, choosing frames, checkout, and the days after - coding all of it in NVivo.</p>
+      <p>The map made one thing impossible to unsee: this wasn't one store, it was two bolted together. The eye exam was <em>medical</em> - clinical, careful, a little anxious. Choosing frames was <em>emotional</em> - playful, identity, “is this me?” The handoff between them was a cliff, and a pen‑and‑paper insurance form sat right in the middle of it, leaking trust by the minute.</p>
       <figure class="sketch" aria-hidden="true">
         <svg viewBox="0 0 240 70" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="34" cy="34" r="14"/><path d="M34 27 v14 M27 34 h14"/>
@@ -406,8 +415,8 @@
       <p>And the cruelest detail: strong‑prescription customers couldn't evaluate frames without their lenses in. We were asking people to fall for something they couldn't actually see.</p>
       <p><span class="mark">The bug wasn't in any one screen. It was in the seam between two of them.</span></p>
       <aside class="note"><span class="arr">↳</span> so the fixes lived in the seam: redesign the exam‑to‑purchase handoff, digitize the insurance step, add visualization tools.</aside>
-      <p>It's textbook Don Norman: when the user's mental model and the system's drift apart, you get a <em>gulf</em> — and the gulf is where people quietly give up. A journey map is just the tool that makes that gulf visible before your customers find it for you.</p>
-      <p class="reading"><span class="lbl">further reading —</span> Don Norman, <em>The Design of Everyday Things</em> · NN/g, <a href="https://www.nngroup.com/articles/journey-mapping-101/" target="_blank" rel="noopener">“Journey Mapping 101”</a>.</p>
+      <p>It's textbook Don Norman: when the user's mental model and the system's drift apart, you get a <em>gulf</em> - and the gulf is where people quietly give up. A journey map is just the tool that makes that gulf visible before your customers find it for you.</p>
+      <p class="reading"><span class="lbl">further reading -</span> Don Norman, <em>The Design of Everyday Things</em> · NN/g, <a href="https://www.nngroup.com/articles/journey-mapping-101/" target="_blank" rel="noopener">“Journey Mapping 101”</a>.</p>
     </article>
 
     <!-- 05 -->
@@ -417,8 +426,8 @@
       <h2>First researcher in the room</h2>
       <p class="dek">making the case for discovery while learning embedded systems at night</p>
       <p class="lede">I've been the first researcher a team ever had more times than I can count.</p>
-      <p><a href="https://www.arduinostudio.com/" target="_blank" rel="noopener">Arduino Studio</a> was a seed‑stage startup building a “no‑code” platform for hardware. Everyone was lovely, and everyone wanted to start building tomorrow. I made the unpopular case for discovery first — then spent my evenings teaching myself embedded systems just to follow the engineers' sentences. (I will not get those evenings back. Worth it.)</p>
-      <p>So I ran the unglamorous trio: user interviews, a competitive analysis, and cognitive walkthroughs. The finding that reframed the product was almost embarrassing in how clean it was — the “no‑code” tool still demanded real code at exactly the moments users felt least capable, and the cognitive load was crushing.</p>
+      <p><a href="https://www.arduinostudio.com/" target="_blank" rel="noopener">Arduino Studio</a> was a seed‑stage startup building a “no‑code” platform for hardware. Everyone was lovely, and everyone wanted to start building tomorrow. I made the unpopular case for discovery first - then spent my evenings teaching myself embedded systems just to follow the engineers' sentences. (I will not get those evenings back. Worth it.)</p>
+      <p>So I ran the unglamorous trio: user interviews, a competitive analysis, and cognitive walkthroughs. The finding that reframed the product was almost embarrassing in how clean it was - the “no‑code” tool still demanded real code at exactly the moments users felt least capable, and the cognitive load was crushing.</p>
       <figure class="sketch" aria-hidden="true">
         <svg viewBox="0 0 230 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
           <rect x="6" y="18" width="58" height="28" rx="6"/>
@@ -429,11 +438,11 @@
         </svg>
         <figcaption>when this → do that</figcaption>
       </figure>
-      <p>Underneath it sat one mismatch: people wanted to describe <em>behavior</em> — “when this happens, do that” — while the tool kept forcing them to think like developers. That single sentence became the product: a behavior‑based interaction model of visual trigger‑condition‑action flows, with templates covering about <strong>80% of use cases</strong> and plain language where there'd been jargon.</p>
-      <p><span class="mark">You earn the right to do research by showing — fast — that it moves the product.</span></p>
-      <p>Building a practice where none exists is half method, half stubbornness — mostly I just refuse to let a team quietly build the wrong thing. Two books basically wrote my job description, and I hand them to anyone starting out: Erika Hall's <em>Just Enough Research</em> — rigor without the ceremony — and Teresa Torres's <em>Continuous Discovery Habits</em>, for keeping it alive once you've earned the seat. The mismatch I found, by the way, was textbook Norman: two mental models that had quietly drifted apart.</p>
-      <p class="reading"><span class="lbl">see it live —</span> <a href="https://www.arduinostudio.com/" target="_blank" rel="noopener">arduinostudio.com ↗</a></p>
-      <p class="reading" style="border-top:none;padding-top:0"><span class="lbl">further reading —</span> Erika Hall, <a href="https://www.goodreads.com/book/show/18667915-just-enough-research" target="_blank" rel="noopener"><em>Just Enough Research</em></a> · Teresa Torres, <a href="https://www.producttalk.org/2021/05/continuous-discovery-habits/" target="_blank" rel="noopener"><em>Continuous Discovery Habits</em></a> (2021).</p>
+      <p>Underneath it sat one mismatch: people wanted to describe <em>behavior</em> - “when this happens, do that” - while the tool kept forcing them to think like developers. That single sentence became the product: a behavior‑based interaction model of visual trigger‑condition‑action flows, with templates covering about <strong>80% of use cases</strong> and plain language where there'd been jargon.</p>
+      <p><span class="mark">You earn the right to do research by showing - fast - that it moves the product.</span></p>
+      <p>Building a practice where none exists is half method, half stubbornness - mostly I just refuse to let a team quietly build the wrong thing. Two books basically wrote my job description, and I hand them to anyone starting out: Erika Hall's <em>Just Enough Research</em> - rigor without the ceremony - and Teresa Torres's <em>Continuous Discovery Habits</em>, for keeping it alive once you've earned the seat. The mismatch I found, by the way, was textbook Norman: two mental models that had quietly drifted apart.</p>
+      <p class="reading"><span class="lbl">see it live -</span> <a href="https://www.arduinostudio.com/" target="_blank" rel="noopener">arduinostudio.com ↗</a></p>
+      <p class="reading" style="border-top:none;padding-top:0"><span class="lbl">further reading -</span> Erika Hall, <a href="https://www.goodreads.com/book/show/18667915-just-enough-research" target="_blank" rel="noopener"><em>Just Enough Research</em></a> · Teresa Torres, <a href="https://www.producttalk.org/2021/05/continuous-discovery-habits/" target="_blank" rel="noopener"><em>Continuous Discovery Habits</em></a> (2021).</p>
     </article>
 
     <!-- 06 -->
@@ -461,16 +470,39 @@
       <p class="reading"><span class="lbl">the project &mdash;</span> <a href="revolutionizing-cx.html">Revolutionizing CX &nearr;</a></p>
     </article>
 
-    <p class="nb-end">— more pages soon —</p>
+    <p class="nb-end">- more pages soon -</p>
     <p class="muted" style="text-align:center;max-width:60ch;margin:14px auto 0;font-size:.95rem">Want to write together, or have me speak? <a href="contact.html" style="color:var(--brown-700);font-weight:600">Get in touch.</a></p>
   </div>
 </section>
 </main>
 
-<footer class="site-footer">
-  <div class="container">© <span data-year>2026</span> Amit Hilel. Designed &amp; built with care.</div>
+<footer class="site-footer" style="text-align:left">
+  <div class="container">
+    <div class="foot-cols">
+      <div>
+        <div class="foot-brand">Amit Hilel</div>
+        <p class="muted" style="margin-top:8px;max-width:36ch">Mixed-methods researcher. Behavioral science, quantitative rigor and hands-on product building.</p>
+        <p class="muted" style="margin-top:4px;font-size:.9rem">Sunnyvale, California · San Francisco Bay Area</p>
+        <div class="social-row" style="justify-content:flex-start;margin-top:10px">
+          <a class="icon-btn" href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21H17v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg></a>
+          <a class="icon-btn" href="https://www.facebook.com/amit.hilel.7" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-2.9h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6v1.9H16l-.4 2.9h-2.1v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a class="icon-btn" href="mailto:amithilel0211@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+        </div>
+      </div>
+      <div><h5>Navigation</h5><a href="index.html">Home</a><a href="research.html">Research</a><a href="products.html">Products</a><a href="lab.html">Research Lab</a><a href="about.html">About</a></div>
+      <div>
+        <h5>More</h5>
+        <a href="behind-the-research.html">Behind the Research</a>
+        <a href="Amit_Hilel_CV_2026.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="https://www.linkedin.com/in/amithilel" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div style="text-align:center;color:var(--brown-500);font-size:.85rem;padding-top:10px">© <span data-year>2026</span> Amit Hilel. Designed &amp; built with care.</div>
+  </div>
 </footer>
 
+<script src="portfolio.js"></script>
 <script src="main.js"></script>
 <script>
 /* Interactive notebook demos (vanilla, progressive-enhancement) */
@@ -481,8 +513,8 @@
   document.querySelectorAll('[data-demo="defaults"]').forEach(function (d) {
     var fill = d.querySelector(".bar-fill"), num = d.querySelector(".bar-num"), cap = d.querySelector(".demo-cap");
     var data = {
-      optin:  { v: 15, c: "When people have to actively choose in, most never get around to it — even when they approve of the goal." },
-      optout: { v: 92, c: "Flip the default — auto-enrolled, easy to opt out — and the same people mostly stay in. Choice preserved, friction removed." }
+      optin:  { v: 15, c: "When people have to actively choose in, most never get around to it - even when they approve of the goal." },
+      optout: { v: 92, c: "Flip the default - auto-enrolled, easy to opt out - and the same people mostly stay in. Choice preserved, friction removed." }
     };
     d.querySelectorAll(".seg-b").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -498,7 +530,7 @@
   document.querySelectorAll('[data-demo="aitrust"]').forEach(function (d) {
     var conf = d.querySelector("[data-confident]"), cal = d.querySelector("[data-calibrated]"), cap = d.querySelector("[data-cap]");
     var caps = {
-      confident: "The confident version is one quotable sentence — and it quietly erased half your users.",
+      confident: "The confident version is one quotable sentence - and it quietly erased half your users.",
       calibrated: "The calibrated version keeps the tension visible and sends you back to the raw quotes to decide."
     };
     d.querySelectorAll(".seg-b").forEach(function (b) {
@@ -535,8 +567,8 @@
         b.classList.add(ok ? "ok" : "no");
         result.hidden = false;
         result.textContent = ok
-          ? "Exactly — that's the finding. It reads as a generic index 'for everyone,' so residents who expected it to know them quietly bounced. The fix wasn't more features; it was a first screen that says 'this one's yours.'"
-          : "Most residents felt the opposite — a generic 'for everyone' index. That first impression set the ceiling on trust, no matter how good the deeper features were.";
+          ? "Exactly - that's the finding. It reads as a generic index 'for everyone,' so residents who expected it to know them quietly bounced. The fix wasn't more features; it was a first screen that says 'this one's yours.'"
+          : "Most residents felt the opposite - a generic 'for everyone' index. That first impression set the ceiling on trust, no matter how good the deeper features were.";
       });
     });
   });
