@@ -272,3 +272,6 @@
 @media(max-width:960px){.art-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.art-grid{grid-template-columns:1fr}}
 .assistant-fab,.assistant-panel,.assistant-badge{display:none!important}
+
+.proof-sec{padding-top:24px}.proof-sec .proof{margin-top:0}
+#about .about-body{display:block;max-width:760px}
