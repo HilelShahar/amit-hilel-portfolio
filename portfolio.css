@@ -277,3 +277,5 @@
 .prod-phone{align-items:flex-start}.prod-phone img{width:60%;height:auto;margin-top:7%;object-fit:cover;border-radius:18px 18px 0 0;box-shadow:0 18px 40px -16px rgba(74,47,23,.45)}
 .prod-wide img{transform:scale(1.4);transform-origin:top center}
 #intro .about-body{display:block}#intro .about-body>div{max-width:760px}
+.hero-skills{margin:-6px 0 26px;font-family:var(--sans);font-weight:700;font-size:1rem;color:var(--brown-700);letter-spacing:.01em;white-space:normal}
+.status-ux-case-study{background:#efe7dc;color:#5a3e24}
