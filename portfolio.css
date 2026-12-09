@@ -10,7 +10,7 @@
 .facts.facts-4{grid-template-columns:repeat(4,1fr)}
 .facts-4 .fact b{font-size:1.5rem}
 @media(max-width:900px){.facts.facts-4{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.facts.facts-4{grid-template-columns:1fr}}
+
 
 /* status + confidentiality labels */
 .status,.conf{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--sans);font-weight:800;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;padding:.34rem .7rem;border-radius:999px;white-space:nowrap}
@@ -279,3 +279,33 @@
 #intro .about-body{display:block}#intro .about-body>div{max-width:760px}
 .hero-skills{margin:-6px 0 26px;font-family:var(--sans);font-weight:700;font-size:1rem;color:var(--brown-700);letter-spacing:.01em;white-space:normal}
 .status-ux-case-study{background:#efe7dc;color:#5a3e24}
+/* ---- mobile polish ---- */
+.rp-grid .mc-thumb img[src*="thumb-whatsapp"],.rp-grid .mc-thumb img[src*="thumb-marketest"]{object-fit:contain;background:#fff;padding:8px}
+@media (max-width:700px){
+  .section{padding-top:56px;padding-bottom:56px}
+  .hero-skills{margin:4px 0 22px;font-size:.95rem;line-height:1.5}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+  .hero-cta .btn{flex:1 1 auto;justify-content:center;text-align:center}
+  .cs-subtitle{font-size:.62em;line-height:1.25;margin-top:.45em}
+  .cs-bigstatement{font-size:1.45rem;text-align:left;margin:0 0 1rem;max-width:none}
+  .section-head,.section-head h2,.section-head h3,.section-head p,.section-head .eyebrow{text-align:left!important;margin-left:0!important;margin-right:0!important}
+  .connect .section-head,.connect .section-head h2,.connect .section-head p,.connect .section-head .eyebrow{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+  .cs-statement-sub,.cs-left,.cs-section p{text-align:left}
+  .facts,.facts.facts-4{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .facts>*{padding:16px 12px!important;margin:0!important}
+  .facts b,.facts strong,.facts h3{font-size:1.15rem!important}
+  .matrix table{border-spacing:3px}
+  .matrix td i{width:13px;height:13px;border-radius:3px}
+  .matrix table{border-spacing:2px!important}
+  .matrix caption{text-align:left;font-size:.85rem}
+  .matrix tbody th{font-size:.66rem;white-space:normal;max-width:78px;line-height:1.15}
+  .matrix th small{font-size:.6rem}
+  .matrix table{margin-inline:0}
+  .matrix td.mx-sep{padding-left:6px}
+  .matrix th{font-size:.68rem;padding:2px 3px}
+  .matrix tbody th{padding-right:6px}
+  .nav-actions .btn-dark{width:42px;height:42px;padding:0!important;justify-content:center;border-radius:12px!important}
+  .nav-actions .btn-dark-sq{width:42px;height:42px;border-radius:12px!important}
+  .proof-row b,.proof b{font-size:1.4rem}
+  .fancards{margin-top:28px}
+}
