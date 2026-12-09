@@ -309,3 +309,13 @@
   .proof-row b,.proof b{font-size:1.4rem}
   .fancards{margin-top:28px}
 }
+
+.proof2 h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:.3rem 0 1.2rem}
+.pcards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pcard{display:flex;flex-direction:column;gap:6px;padding:20px;border-radius:18px;background:#fff;border:1px solid #eadfd2;text-decoration:none;color:var(--brown-800);transition:transform .2s,box-shadow .2s}
+.pcard:hover{transform:translateY(-2px);box-shadow:0 12px 28px -16px rgba(74,47,23,.35)}
+.pcard b{font-family:var(--display,inherit);font-size:2rem;font-weight:900;color:var(--brown-900);line-height:1}
+.pcard span{font-size:.95rem;line-height:1.4;color:var(--brown-700);flex:1}
+.pcard em{font-style:normal;font-weight:700;font-size:.85rem;color:var(--brown-600);margin-top:6px}
+@media(max-width:900px){.pcards{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.pcard{padding:14px}.pcard b{font-size:1.6rem}.pcard span{font-size:.85rem}}
